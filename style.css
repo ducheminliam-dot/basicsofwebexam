@@ -134,8 +134,36 @@ nav a:hover {
   margin-bottom: 12px;
 }
 
-.Intro_boat p {
-  color: #334155;
+.img-intro {
+  display: flex;
+  align-items: flex-start; 
+  gap: 24px;
+}
+
+.img-intro p {
+  flex: 1;
+  margin-bottom: 0;
+  color: #0f2942;
+}
+
+.img-intro img {
+  width: 35%; 
+  max-width: 320px;
+  height: auto; 
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .img-intro {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .img-intro img {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 main {
@@ -215,3 +243,4 @@ tbody tr:hover {
   background-color: #1e4976;
   transform: translateY(-1px);
 }
+
