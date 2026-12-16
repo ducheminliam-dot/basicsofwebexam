@@ -53,6 +53,8 @@ nav a {
         color: var(--light);
         text-decoration: none;
         font-weight: normal;
+        transition: transform 0.3s ease;
+        display: inline-block;
     }
 
 nav a[aria-current="page"] {
@@ -60,7 +62,7 @@ nav a[aria-current="page"] {
 }
 
 nav a:hover {
-        color: var(--primary);
+        transform: scale(1.1);
     }
 
 .cards {
