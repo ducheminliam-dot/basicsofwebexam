@@ -18,13 +18,17 @@
 
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="contact.html" aria-current="page">Contact</a><li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
     <main>
         <h1>Contact Us</h1>
+        <p class="contact-intro">
+            Have a question about one of our boats?
+            Get in touch with our team and we will be happy to help.
+        </p>
         <form id="entry-form" method="post">
             <p id="form-description">* Required field</p>
 
@@ -35,14 +39,18 @@
             <input type="email" id="email" name="email" required>
 
             <label for="telephone">Telephone:</label>
-            <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}">
+            <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}" aria-describedby="telephone-help">
+
+            <small id="telephone-help">
+                Enter 7 to 15 digits, optionally starting with +.
+            </small>
 
             <label for="boat">Boat of interest*:</label>
             <select id="boat" name="boat" required>
                 <option value="">-- Choose a boat --</option>
-                <option value="Boat1">Boat1</option>
-                <option value="Boat2">Boat2</option>
-                <option value="Boat3">Boat3</option>
+                <option value="Boat1">Terhi - 475 Twin C</option>
+                <option value="Boat2">Yamarin - 47 Twin Console</option>
+                <option value="Boat3">Suvi - 4750 Duo</option>
             </select>
 
             <label for="message">Message*:</label>
@@ -53,5 +61,40 @@
             </div>
         </form>
     </main>
+    <footer>
+        <div class="footer-container">
+            
+            <div class="footer-section">
+                <h3>Layon</h3>
+                <p>
+                    12 Rue du Port<br>
+                    49130 Les Ponts-de-Cé<br>
+                    France<br>
+                    Tel : <a href="tel:+33123456789">+33 1 23 45 67 89</a>
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact hours</h4>
+                <ul>
+                    <li>Monday - Friday : 11:00 - 22:00</li>
+                    <li>Saturday : 11:00 - 20:00</li>
+                    <li>Sunday : Closed</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+                </div>
+            </div>
+
+        </div>
+
+        <p>&copy; 2026 Layon. All right reserved</p>
+    </footer>
 </body>
 </html>

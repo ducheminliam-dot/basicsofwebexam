@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 :root {
         --primary: #e10e49;
         --light: #ffffff;
@@ -9,6 +13,7 @@
     }
 
 body {
+        margin: 0;
         font-family: Arial, Helvetica, sans-serif;
         background-color: var(--light);
         color: var(--dark);
@@ -28,13 +33,10 @@ header {
 .logo {
         font-size: 1.4rem;
         font-weight: bold;
-        color: var(--light);
         margin-left: 24px;
+        color: #f8d568;
     }
 
-.logo span {
-        color: var(--primary);
-    }
 
 nav {
         min-height: 72px;
@@ -50,11 +52,12 @@ nav ul {
     }
 
 nav a {
-        color: var(--light);
+        color: #f8d568;
         text-decoration: none;
         font-weight: normal;
         transition: transform 0.3s ease;
         display: inline-block;
+        margin-right: 24px;
     }
 
 nav a[aria-current="page"] {
@@ -126,6 +129,13 @@ form select:focus {
     box-shadow: 0 0 0 3px rgba(225, 14, 73, 0.15);
 }
 
+.contact-intro {
+    text-align: center;
+    color: #64748b;
+    max-width: 550px;
+    margin: 0 auto 30px;
+}
+
 @media (max-width: 750px) {
     .cards {
         grid-template-columns: repeat(2, 1fr);
@@ -136,6 +146,25 @@ form select:focus {
         padding: 20px;
     }
     
+}
+
+@media (max-width: 600px) {
+    main {
+        margin-top: 35px;
+        padding: 0 16px;
+    }
+
+    main h1 {
+        font-size: 2rem;
+    }
+
+    #entry-form {
+        padding: 24px 18px;
+    }
+
+    nav {
+        padding: 12px 16px;
+    }
 }
 
 @media (max-width: 550px) {
@@ -294,3 +323,133 @@ tbody tr:hover {
   transform: translateY(-1px);
 }
 
+footer {
+    background-color: #0f2942;
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    margin-top: 4rem;
+}
+
+footer h3 {
+    font-family: "Italianno", cursive;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #f8d568;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto 2rem;
+    text-align: left;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.8rem;
+    color: #f8d568;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 0.3rem;
+}
+
+.footer-section p {
+    font-style: normal;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+.footer-section p a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section p a:hover {
+    color: #f8d568;
+    text-decoration: underline;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: #f8d568;
+    padding-left: 5px;
+}
+
+main {
+    max-width: 960px;
+    margin: 55px auto 70px;
+    padding: 0 24px;
+}
+
+main h1 {
+    text-align: center;
+    color: #0f2942;
+    font-size: 2.4rem;
+    margin-bottom: 12px;
+}
+
+main h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background-color: #d6ad45;
+    margin: 14px auto 30px;
+    border-radius: 4px;
+}
+
+.button-row {
+    margin-top: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background-color: #0f2942;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+form button:hover {
+    background-color: #d6ad45;
+    color: #0f2942;
+    transform: translateY(-2px);
+}
+
+form button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #d6ad45;
+    outline-offset: 4px;
+}
