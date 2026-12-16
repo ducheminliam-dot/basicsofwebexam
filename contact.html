@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="icone.ico">
+    <link rel="stylesheet" href="style.css">
+    <title>Layon website</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    Layon
+                </div>
+
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="contact.html">Contact</a><li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Contact Us</h1>
+        <form id="entry-form" method="post">
+            <p id="form-description">* Required field</p>
+
+            <label for="name">Name*:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email address*:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="username">Username*:</label>
+            <input type="text" id="username" name="username" minlength="3" required>
+
+            <label for="password">Password*:</label>
+            <input type="password" id="password" minlength="8" required>
+
+            <label for="usertype">User type*:</label>
+            <select id="usertype" name="usertype" required>
+                <option value="">Select your traveler profile</option>
+                <option value="reader">Blog Reader</option>
+                <option value="traveler">Fellow Traveler in Finland</option>
+                <option value="local">Finnish Local Guide</option>
+                <option value="photographer">Travel Photographer</option>
+            </select>
+
+            <div class="checkbox-row">
+                <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                <label for="terms">I accept the Terms of Use*</label>
+            </div>
+
+            <div class="button-row">
+                <button type="submit">Save details</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
