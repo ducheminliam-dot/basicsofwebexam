@@ -30,6 +30,7 @@ header {
         font-size: 1.4rem;
         font-weight: bold;
         color: var(--light);
+        margin-left: 24px;
     }
 
 .logo span {
@@ -181,7 +182,7 @@ form select:focus {
 
 .img-intro {
   display: flex;
-  align-items: flex-start; 
+  align-items: center; 
   gap: 24px;
 }
 
