@@ -29,7 +29,7 @@
             Have a question about one of our boats?
             Get in touch with our team and we will be happy to help.
         </p>
-        <form id="entry-form">
+        <form id="entry-form" method="post" action="https://httpbin.org/post">
             <p id="form-description">* Required field</p>
 
             <label for="name">Name*:</label>
@@ -57,7 +57,7 @@
             <textarea id="message" name="message" rows="5" required></textarea>
 
             <div class="button-row">
-                <button type="submit" onclick="alert('Message submitted')">Submit</button>
+                <button type="submit">Submit</button>
             </div>
         </form>
     </main>
