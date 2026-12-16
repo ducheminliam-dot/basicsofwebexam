@@ -123,10 +123,11 @@ form select {
 }
 
 form input:focus,
+form textarea:focus,
 form select:focus {
     outline: none;
     border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(225, 14, 73, 0.15);
+    box-shadow: 0 0 0 3px #f8d568;
 }
 
 .contact-intro {
@@ -134,6 +135,18 @@ form select:focus {
     color: #64748b;
     max-width: 550px;
     margin: 0 auto 30px;
+}
+
+caption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 @media (max-width: 750px) {
@@ -386,6 +399,11 @@ footer h3 {
     line-height: 1.8;
 }
 
+.footer-section address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
 .social-links {
     display: flex;
     flex-direction: column;
@@ -454,4 +472,13 @@ form button:focus-visible,
 a:focus-visible {
     outline: 3px solid #d6ad45;
     outline-offset: 4px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #d6ad45;
+    outline-offset: 3px;
 }

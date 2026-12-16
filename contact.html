@@ -29,17 +29,17 @@
             Have a question about one of our boats?
             Get in touch with our team and we will be happy to help.
         </p>
-        <form id="entry-form" action="https://httpbin.org/post" method="post">
+        <form id="entry-form">
             <p id="form-description">* Required field</p>
 
             <label for="name">Name*:</label>
-            <input type="text" id="name" name="name" required>
+            <input type="text" id="name" name="name" required autocomplete="name">
 
             <label for="email">Email address*:</label>
-            <input type="email" id="email" name="email" required>
+            <input type="email" id="email" name="email" required autocomplete="email">
 
             <label for="telephone">Telephone:</label>
-            <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}" aria-describedby="telephone-help">
+            <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}" autocomplete="tel" aria-describedby="telephone-help">
 
             <small id="telephone-help">
                 Enter 7 to 15 digits, optionally starting with +.
@@ -57,7 +57,7 @@
             <textarea id="message" name="message" rows="5" required></textarea>
 
             <div class="button-row">
-                <button type="submit">Submit</button>
+                <button type="submit" onclick="alert('Message submitted')">Submit</button>
             </div>
         </form>
     </main>
@@ -66,12 +66,12 @@
             
             <div class="footer-section">
                 <h3>Layon</h3>
-                <p>
+                <address>
                     12 Rue du Port<br>
                     49130 Les Ponts-de-Cé<br>
                     France<br>
                     Tel : <a href="tel:+33123456789">+33 1 23 45 67 89</a>
-                </p>
+                </address>
             </div>
 
             <div class="footer-section">
@@ -85,11 +85,13 @@
 
             <div class="footer-section">
                 <h4>Follow us</h4>
-                <div class="social-links">
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
-                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
-                </div>
+                <nav aria-label="Social media">
+                    <div class="social-links">
+                        <a href="https://instagram.com">Instagram</a>
+                        <a href="https://facebook.com">Facebook</a>
+                        <a href="https://tiktok.com">TikTok</a>
+                    </div>
+                </nav>
             </div>
 
         </div>
