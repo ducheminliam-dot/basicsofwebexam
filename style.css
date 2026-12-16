@@ -15,6 +15,10 @@ body {
         line-height: 1.6;
     }
 
+main img{
+    margin-top: 90px;
+}
+
 header {
         border-bottom: 1px solid #e5e5e5;
     }
