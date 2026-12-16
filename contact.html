@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="icone.ico">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>Layon website</title>
 </head>
 <body>
@@ -16,8 +17,8 @@
                 </div>
 
                 <ul>
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="contact.html">Contact</a><li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a><li>
                 </ul>
             </nav>
         </div>
@@ -33,28 +34,22 @@
             <label for="email">Email address*:</label>
             <input type="email" id="email" name="email" required>
 
-            <label for="username">Username*:</label>
-            <input type="text" id="username" name="username" minlength="3" required>
+            <label for="telephone">Telephone:</label>
+            <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}">
 
-            <label for="password">Password*:</label>
-            <input type="password" id="password" minlength="8" required>
-
-            <label for="usertype">User type*:</label>
-            <select id="usertype" name="usertype" required>
-                <option value="">Select your traveler profile</option>
-                <option value="reader">Blog Reader</option>
-                <option value="traveler">Fellow Traveler in Finland</option>
-                <option value="local">Finnish Local Guide</option>
-                <option value="photographer">Travel Photographer</option>
+            <label for="boat">Boat of interest*:</label>
+            <select id="boat" name="boat" required>
+                <option value="">-- Choose a boat --</option>
+                <option value="Boat1">Boat1</option>
+                <option value="Boat2">Boat2</option>
+                <option value="Boat3">Boat3</option>
             </select>
 
-            <div class="checkbox-row">
-                <input type="checkbox" id="terms" name="terms" value="accepted" required>
-                <label for="terms">I accept the Terms of Use*</label>
-            </div>
+            <label for="message">Message*:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
 
             <div class="button-row">
-                <button type="submit">Save details</button>
+                <button type="submit">Submit</button>
             </div>
         </form>
     </main>
