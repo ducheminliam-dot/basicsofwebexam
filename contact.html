@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="icone.ico">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
     <title>Layon website</title>
 </head>
 <body>
@@ -36,8 +37,9 @@
             <label for="telephone">Telephone:</label>
             <input type="tel" id="telephone" name="telephone" pattern="[+]?[0-9]{7,15}">
 
-            <label for="choice">Boat of interest*:</label>
-            <select id="choice" name="choice" required>
+            <label for="boat">Boat of interest*:</label>
+            <select id="boat" name="boat" required>
+                <option value="">-- Choose a boat --</option>
                 <option value="Boat1">Boat1</option>
                 <option value="Boat2">Boat2</option>
                 <option value="Boat3">Boat3</option>
